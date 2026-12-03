@@ -1,16 +1,27 @@
-def add_with_print(a, b):
-    result = a + b
-    print(result)  # shows the number
+def calculate_percentage(score, full_marks):
+    return score / full_marks * 100
 
-def add_with_return(a, b):
-    result = a + b
-    return result  # gives the number back
 
-x = add_with_print(5, 3)
-print(f"x contains: {x}")
+def get_grade(percentage):
+    if percentage >= 80:
+        return "A"
+    elif percentage >= 65:
+        return "B"
+    elif percentage >= 50:
+        return "C"
+    else:
+        return "F"
 
-y = add_with_return(5, 3)
-print(f"y contains: {y}")
 
-print(y + 1)
-print(x + 1)
+def get_comment(grade):
+    if grade == "A":
+        return "Excellent"
+    elif grade == "B":
+        return "Good"
+    elif grade == "C":
+        return "Pass"
+    else:
+        return "Try again"
+
+test1 = get_comment(get_grade(calculate_percentage(80, 100)))
+print(test1)
