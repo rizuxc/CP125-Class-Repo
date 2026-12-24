@@ -1,27 +1,12 @@
-def calculate_percentage(score, full_marks):
-    return score / full_marks * 100
+numbers = [1, 2, 3, 4, 5]
+squared_num = []
+for item in numbers:
+    squared_num.append(item ** 2)
 
+print(squared_num)
 
-def get_grade(percentage):
-    if percentage >= 80:
-        return "A"
-    elif percentage >= 65:
-        return "B"
-    elif percentage >= 50:
-        return "C"
-    else:
-        return "F"
+cubed_numbers = [tems ** 3 for tems in numbers]
+print(cubed_numbers)
 
-
-def get_comment(grade):
-    if grade == "A":
-        return "Excellent"
-    elif grade == "B":
-        return "Good"
-    elif grade == "C":
-        return "Pass"
-    else:
-        return "Try again"
-
-test1 = get_comment(get_grade(calculate_percentage(80, 100)))
-print(test1)
+strings = [[3, 5], [1, 7]]
+print(strings)

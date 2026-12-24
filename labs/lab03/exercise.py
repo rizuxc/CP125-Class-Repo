@@ -1,14 +1,6 @@
-lists = [
-    ["Ryan", 18, "159cm"],
-    ["Aqif", 18, "158cm"],
-    ["Afiq", 18, "169cm"],
-    ["Blane", 18, "167cm"],
-    ["Kevin", 18, "167cm"],
-    ["Rizky", 18, "173cm"]
-    ]
+def avg_finder(lists):
+    avg = sum(lists) / len(lists)
+    return avg
 
-for list in range(len(lists)):
-    print(list, lists[list])
-
-list1 = [5, 6, 7, 4]
-print(len(list1))
+luh = [1, 2, 3]
+print(avg_finder(luh))
